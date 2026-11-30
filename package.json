@@ -13,10 +13,10 @@
   },
   "devDependencies": {
     "@types/escape-html": "^1.0.4",
-    "@types/node": "^26.6.6",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2008",
+    "@types/node": "^26.6.11",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }
