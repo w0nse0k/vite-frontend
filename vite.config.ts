@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import fs from "node:fs";
 
-const input = fs.globSync(["index.html", "books/*.html"]);
+const input = fs.globSync(["index.html", "books/*.html", "example/*.html"]);
 console.log("input", input);
 
 export default defineConfig({
