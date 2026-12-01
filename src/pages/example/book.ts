@@ -3,6 +3,7 @@
  */
 import type { Book } from "../../utils/types";
 
+// search params (?id=xxx) 에서 id를 가져옵니다.
 const params = new URLSearchParams(window.location.search);
 const { id } = Object.fromEntries(params.entries());
 
@@ -13,8 +14,7 @@ if (!response.ok) {
   );
 }
 const book = (await response.json()) as Book;
-console.log("book", book);
-const html = `
+document.querySelector("#main")!.innerHTML = `
   <h3>책 상세 정보</h3>
   <ul>
     <li>번호: ${book.id}</li>
@@ -22,5 +22,3 @@ const html = `
     <li>가격: ${book.price}</li>
     <li>설명: ${book.description}</li>
   </ul>`;
-
-document.querySelector("#main")!.innerHTML = html;
