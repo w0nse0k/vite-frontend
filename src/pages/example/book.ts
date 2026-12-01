@@ -21,4 +21,5 @@ document.querySelector("#main")!.innerHTML = `
     <li>제목: ${book.title}</li>
     <li>가격: ${book.price}</li>
     <li>설명: ${book.description}</li>
+    <li><img src="${book.image}" alt="${book.title}"></li>
   </ul>`;
